@@ -1,0 +1,18 @@
+{
+  "name": "antigravity-ui",
+  "displayName": "Antigravity UI",
+  "version": "1.0.0",
+  "description": "Comprehensive Style, UI, Tailwind CSS, Bootstrap, WCAG 2.2 accessibility, and design-token testing plugin for Google Antigravity. 13 sub-skills (1 orchestrator + 5 lifecycle + 7 specialist) and 9 sub-agents pair zero-dependency static analyzers with Chrome DevTools live DOM checks, 0-100 UI health scoring, SARIF v2.1.0, HTML & PDF reports, and drift tracking.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "webdotpulse",
+    "url": "https://github.com/webdotpulse"
+  },
+  "homepage": "https://github.com/webdotpulse/Antigravity-ui",
+  "repository": "https://github.com/webdotpulse/Antigravity-ui",
+  "suggestedPrompts": [
+    "Run a full Style, UI, Tailwind, and Bootstrap audit on this codebase with /ui audit",
+    "Check Tailwind v3/v4 class conflicts, Bootstrap 4/5 grid markup, and WCAG 2.2 color contrast",
+    "Verify live responsive layout, overflow, and dark-mode parity across mobile and desktop viewports with /ui live"
+  ]
+}

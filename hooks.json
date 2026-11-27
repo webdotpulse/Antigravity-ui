@@ -1,0 +1,30 @@
+{
+  "ui-command-guard": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/run-python-hook.js ./hooks/guard-ui-command.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  },
+  "ui-deliverable-validator": {
+    "PreToolUse": [
+      {
+        "matcher": "edit_file|write_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/run-python-hook.js ./hooks/validate-ui-deliverable.py",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
+}

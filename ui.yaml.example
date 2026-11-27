@@ -1,0 +1,77 @@
+# Antigravity UI configuration example
+# Copy to `ui.yaml` in your project root (or run `/ui init`) to customize thresholds and scope.
+
+target:
+  url: ""
+  viewports:
+    - 375x812
+    - 768x1024
+    - 1280x800
+    - 1440x900
+  themes:
+    - light
+    - dark
+
+scope:
+  include:
+    - "**/*.html"
+    - "**/*.htm"
+    - "**/*.css"
+    - "**/*.scss"
+    - "**/*.sass"
+    - "**/*.less"
+    - "**/*.jsx"
+    - "**/*.tsx"
+    - "**/*.vue"
+    - "**/*.svelte"
+    - "**/*.astro"
+    - "**/*.blade.php"
+    - "**/*.jinja"
+    - "**/*.jinja2"
+    - "**/*.twig"
+    - "**/*.erb"
+  exclude:
+    - "node_modules/**"
+    - "vendor/**"
+    - ".git/**"
+    - ".venv/**"
+    - "venv/**"
+    - "dist/**"
+    - "build/**"
+    - ".next/**"
+    - ".nuxt/**"
+    - "coverage/**"
+    - "deliverables/**"
+    - "**/*.min.css"
+    - "**/*.min.js"
+
+frameworks:
+  # Supported overrides: "auto", "false", "v3", "v4" (Tailwind) / "v3", "v4", "v5" (Bootstrap)
+  tailwind: "auto"
+  bootstrap: "auto"
+
+accessibility:
+  wcag_level: "AA"
+  min_touch_target_px: 24
+  recommended_touch_target_px: 44
+
+thresholds:
+  min_health_score: 80
+  max_important_per_file: 3
+  max_specificity_score: 40
+  max_arbitrary_tailwind_ratio: 0.25
+  fail_on:
+    critical: 1
+    high: 5
+
+# Optional list of rule IDs to suppress globally (or use inline `agy-ui-disable-next-line <rule-id>`)
+ignore_rules: []
+
+reporting:
+  output_dir: "deliverables"
+  sarif: true
+  html: true
+  pdf: true
+
+drift:
+  db_path: ".ui-drift/baselines.db"

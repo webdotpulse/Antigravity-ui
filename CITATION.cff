@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use Antigravity UI in research or engineering workflows, please cite it as below."
+title: "Antigravity UI"
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+authors:
+  - alias: webdotpulse
+repository-code: "https://github.com/webdotpulse/Antigravity-ui"
+url: "https://github.com/webdotpulse/Antigravity-ui"
+keywords:
+  - google-antigravity
+  - ui-testing
+  - tailwind-css
+  - bootstrap
+  - css-audit
+  - accessibility
+  - wcag
+  - design-tokens
